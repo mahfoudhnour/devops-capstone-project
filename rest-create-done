@@ -1,0 +1,13 @@
+$ curl -i -X POST http://127.0.0.1:8000/accounts -H "Content-Type: application/json" -d '{"name":"Nour Test","email":"nour.test@example.com","address":"Tunis, Tunisia","phone_number":"12345678"}'
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   245  100   140  100   105   9602   7202 --:--:-- --:--:-- --:--:-- 17500
+HTTP/1.1 201 CREATED
+Server: Werkzeug/2.1.2 Python/3.9.25
+Date: Tue, 22 Dec 2026 17:10:24 GMT
+Content-Type: application/json
+Content-Length: 140
+Location: /
+Connection: close
+
+{"address":"Tunis, Tunisia","date_joined":"2026-12-22","email":"nour.test@example.com","id":1,"name":"Nour Test","phone_number":"12345678"}
